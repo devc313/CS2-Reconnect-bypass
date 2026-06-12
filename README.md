@@ -23,10 +23,20 @@ A tool that works with CS2. When you get **kicked** from a competitive match, th
 ### Requirements
 
 - Windows 10 / 11
-- Python 3.8+
-- PyQt5
+- **Option A (pre-built exe):** Nothing — just download and run
+- **Option B (from source):** Python 3.8+, PyQt5
 
 ### Installation
+
+#### Option A — Pre-built executable (no Python needed)
+
+```
+Just run: dist\ReconnectBypass.exe
+```
+
+Or double-click `start.bat`.
+
+#### Option B — From source
 
 ```batch
 # 1. Install dependencies
@@ -36,11 +46,20 @@ install.bat
 start.bat
 ```
 
-Or manually:
+#### Option C — Build your own executable
+
+```batch
+# Run the build script (requires Python + PyInstaller)
+build.bat
+```
+
+This creates `dist\ReconnectBypass.exe`.
+
+Manually:
 
 ```bash
-pip install PyQt5
-python reconnect_bypass.py
+pip install pyinstaller
+pyinstaller --onefile --noconsole --name "ReconnectBypass" reconnect_bypass.py
 ```
 
 ### Usage
@@ -77,10 +96,20 @@ CS2 ile çalışan bir araç. **Rekabetçi maçtan atıldığınızda** (`kicked
 ### Gereksinimler
 
 - Windows 10 / 11
-- Python 3.8+
-- PyQt5
+- **A Seçeneği (hazır exe):** Hiçbir şey gerekmez — indir ve çalıştır
+- **B Seçeneği (kaynak kod):** Python 3.8+, PyQt5
 
 ### Kurulum
+
+#### A Seçeneği — Hazır çalıştırılabilir dosya (Python gerekmez)
+
+```
+Direkt çalıştır: dist\ReconnectBypass.exe
+```
+
+Ya da `start.bat`'a çift tıklayın.
+
+#### B Seçeneği — Kaynak koddan
 
 ```batch
 # 1. Bağımlılıkları kur
@@ -90,11 +119,20 @@ install.bat
 start.bat
 ```
 
-Ya da manuel:
+#### C Seçeneği — Kendi exe'ni derle
+
+```batch
+# Derleme scriptini çalıştır (Python + PyInstaller gerekir)
+build.bat
+```
+
+Bu komut `dist\ReconnectBypass.exe` dosyasını oluşturur.
+
+Manuel:
 
 ```bash
-pip install PyQt5
-python reconnect_bypass.py
+pip install pyinstaller
+pyinstaller --onefile --noconsole --name "ReconnectBypass" reconnect_bypass.py
 ```
 
 ### Kullanım
@@ -116,10 +154,12 @@ python reconnect_bypass.py
 
 | File | Description |
 |---|---|
-| `reconnect_bypass.py` | Main application |
-| `install.bat` | Installs PyQt5 dependency |
-| `start.bat` | Launches the application |
-| `README.md` | This file |
+| `reconnect_bypass.py` | Main application / Ana uygulama |
+| `install.bat` | Installs PyQt5 dependency / Bağımlılıkları kurar |
+| `start.bat` | Launches the application / Uygulamayı başlatır |
+| `build.bat` | Builds standalone exe / Exe derler |
+| `dist\ReconnectBypass.exe` | Pre-built executable / Hazır çalıştırılabilir |
+| `README.md` | This file / Bu dosya |
 
 ## Disclaimer
 
